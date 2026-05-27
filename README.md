@@ -1,7 +1,10 @@
-# MailMind / Email Drafter Agent
+# MailMind.io
 
-**MailMind** is an AI-powered email drafting assistant built with **Streamlit**, **LangChain**, and **LangGraph**. It provides a polished web UI for generating professional emails, refining drafts, and saving them locally.
+**MailMind.io** is an AI-powered email drafting assistant built with **Streamlit**, **LangChain**, and **LangGraph**. It provides a polished web UI for generating professional emails, refining drafts, and saving them locally.
 
+
+## Demonstration!!:
+![results](page.jpeg)
 ## 🚀 Features
 
 - Modern Streamlit-based UI with a professional dark theme
@@ -152,7 +155,4 @@ The repository ignores:
 - `.streamlit/`
 - temporary Python files and caches
 - `.env` files
-
-## 🙌 Final Notes
-
-This project is designed to be a complete AI-assisted email drafting tool with a refined Streamlit interface and a clean separation between UI, agent logic, and tool logic. For best results, keep your `.env` configuration up to date and run the app via Streamlit.
+# Thank you!!
